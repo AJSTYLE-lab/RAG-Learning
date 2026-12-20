@@ -1,0 +1,11 @@
+id,title,category,content,author,date
+1,Leave Policy,HR,"Employees get 20 days of paid annual leave per year. Requests must be submitted at least one week in advance.",Sara Khan,2026-01-15
+2,Sick Leave,HR,"Employees get 10 paid sick days per year. A medical certificate is required for absences longer than 2 days.",Sara Khan,2026-01-20
+3,Remote Work,HR,"Staff may work from home up to 2 days per week with their manager's approval.",Ali Raza,2026-02-05
+4,Password Rules,IT,"Passwords must be at least 12 characters long. Multi-factor authentication is mandatory for all accounts.",Hina Malik,2026-02-18
+5,Laptop Requests,IT,"New laptops are issued within 5 working days after the IT ticket is approved.",Hina Malik,2026-03-02
+6,VPN Access,IT,"Use the company VPN when connecting from public or home networks.",Usman Tariq,2026-03-12
+7,Expense Claims,Finance,"Submit expense claims with receipts within 30 days. Approved claims are paid with the next salary.",Ayesha Noor,2026-04-01
+8,Travel Allowance,Finance,"The daily meal allowance for business travel is PKR 3000. Flights must be booked in economy class.",Ayesha Noor,2026-04-10
+9,Onboarding,HR,"New employees complete orientation in their first week and are assigned a mentor for three months.",Ali Raza,2026-05-06
+10,Training Budget,Finance,"Each employee has an annual training budget of PKR 50000 for courses and certifications.",Bilal Ahmed,2026-05-22

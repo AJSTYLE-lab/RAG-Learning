@@ -1,0 +1,6 @@
+I am using GROQ API for LLM and qdrent (inmemory) vector database
+
+Embedding model: google,huggging face(learnign purpose), cohere(production level)
+
+
+QDRENT is a database.

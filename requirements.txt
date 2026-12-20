@@ -1,0 +1,16 @@
+dotenv
+google-genai
+langchain-google-genai
+langchain
+langgraph
+pymupdf
+pypdf
+cohere
+qdrent-client
+langchain-qdrent
+langchain-community
+beautifulsoup4
+langchain_huggingface 
+sentence-transformers
+langchain-cohere
+qdrant_client
