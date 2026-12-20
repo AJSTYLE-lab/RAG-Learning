@@ -127,6 +127,3 @@ Qdrant must be running (step 5) before you run notebook 03 and later.
 - Do not commit `.env`, `RAGEnv/` or `qdrant_storage/`.
 - Add your own documents to the `data/` folder to experiment with different sources.
 
-## License
-
-<Add a license, e.g. MIT, or remove this section>
